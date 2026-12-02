@@ -1,0 +1,15 @@
+{
+    "d_msa_hidden": 64,
+    "d_template_hidden": 64,
+    "d_token_single_cond": 384,
+    "d_token_pair_cond": 128,
+    "N_head_in_MSA_module": 8,
+    "N_head_in_tri_attention": 4,
+    "N_head_attention": 16,
+    "N_block_template_embedder": 0,
+    "N_block_MSA_module": 4,
+    "N_block_pairformer": 4,
+    "N_block_flow": 4,
+    "p_drop_MSA": 0.15,
+    "p_drop_pair": 0.25
+}

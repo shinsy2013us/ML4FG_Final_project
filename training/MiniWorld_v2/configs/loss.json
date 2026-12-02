@@ -1,0 +1,15 @@
+{
+    "w_dist": 0.3,
+    "w_str": 1.0,
+    "w_all": 0.5,
+    "w_aa": 1.0,
+    "w_lddt": 0.01,
+    "w_pae": 0.01,
+    "w_blen": 0.0,
+    "w_bang": 0.0,
+    "w_lj": 0.0,
+    "w_hb": 0.0,
+    "w_bind": 0.0,
+    "lj_lin": 0.75,
+    "use_H": false
+}

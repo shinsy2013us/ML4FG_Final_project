@@ -1,0 +1,17 @@
+{
+    "pickle_data": {
+        "PDB_mmcif_dir": "/home/data/psk6950/mmcif/",
+        "PDB_msa_dir": "/home/data/psk6950/a3m/"
+    },
+    "ID_to_source_dir": "/home/data/psk6950/new_ID_to_source_dict.txt",
+    "PDB_ID_to_info_dir": "/home/data/psk6950/list_PSK_v04.csv",
+    "PDB_Monomer_ID_to_info_dir": "/home/data/psk6950/valid_PDB_Monomer_ID_list.txt",
+    "PDB_Complex_ID_to_info_dir": "/home/data/psk6950/valid_PDB_Complex_ID_list.txt",
+    "PDB_ID_full_sequence": "/home/data/psk6950/new_PDB_ID_full_sequence.txt",
+    "train_ID_list": "/home/data/psk6950/train_ID_list.txt",
+    "valid_PDB_ID_list": "/home/data/psk6950/valid_PDB_ID_list.txt",
+    "ID_to_same_chain_dict": "/home/data/psk6950/ID_to_same_chain_dict.pt",
+    "train_FB_csv_path": "/home/data/psk6950/train_FB_plddt80.csv",
+    "valid_FB_csv_path": "/home/data/psk6950/valid_FB_plddt80.csv",
+    "FB_pdb_dir_path": "/home/data/psk6950/fb_af/pdb/"
+}

@@ -1,0 +1,19 @@
+{
+    "model_name": "BFF",
+    "use_FB": false,
+    "n_example_per_epoch": 9600,
+    "batch_size": 1,
+    "lr": 0.001,
+    "l2_coeff": 0.0001,
+    "num_epochs": 100,
+    "port": 12111,
+    "seed": 0,
+    "accum": 16,
+    "SE3_aug" : 16,
+    "time_aug" : 4,
+    "interactive": false,
+    "use_trained_model": 0,
+    "world_size": 4,
+    "backend" : "nccl",
+    "optimiaer" : "AdamW"
+}

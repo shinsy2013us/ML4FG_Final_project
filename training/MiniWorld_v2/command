@@ -1,0 +1,1 @@
+python -u training/MiniWorld_v2/MiniWorld_v2_training.py -config_dir "training/MiniWorld_v2/configs" > ./log/log_MiniWorld_v2_Ca_distogram_clash_0.txt 2> ./log/err_MiniWorld_v2_Ca_distogram_clash_0.txt
